@@ -1,0 +1,36 @@
+{
+  "name": "FSP Hannover · Clinical Studio",
+  "short_name": "FSP Hannover",
+  "description": "استوديو التحضير الشامل لامتحان اللغة الطبية FSP في هانوفر (Niedersachsen) — 75 حالة، 239 خبرة حقيقية، 957 مصطلحًا طبيًا، ونظام الـ Anamnese.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f8fafc",
+  "theme_color": "#087f78",
+  "lang": "ar",
+  "dir": "rtl",
+  "categories": [
+    "education",
+    "medical"
+  ],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
